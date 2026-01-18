@@ -4,6 +4,7 @@ import lombok.*;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Document(collection = "mentees")
@@ -20,6 +21,6 @@ public class Mentee {
     private String mentorId;         // Assigned mentor
 
     private String education;        // BTech, MCA, etc
-    private List<String> documents;  // Resume, certificates URLs
+    private List<String> documents=new ArrayList<>();  // Resume, certificates URLs
 }
 
